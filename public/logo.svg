@@ -1,0 +1,11 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Orange Background -->
+  <rect x="2" y="2" width="36" height="36" rx="8" fill="#E88737"/>
+  <!-- Black Bar -->
+  <rect x="2" y="28" width="36" height="4" fill="#000000"/>
+  <!-- White Letter J -->
+  <path d="M12 10 L12 28 L18 28 L18 24 L15 24 L15 13 L12 13 Z" fill="#FFFFFF"/>
+  <!-- White Arrow/Growth symbol -->
+  <path d="M22 16 L22 26 L26 26 L26 16 L28 16 L24 11 L20 16 Z" fill="#FFFFFF"/>
+</svg>
+
